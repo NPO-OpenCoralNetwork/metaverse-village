@@ -11,8 +11,8 @@
 ## ✨ Key Features (Vision)
 
 - **🌏 Real & Virtual Connection**: リアルの村の活動がメタバースに反映され、メタバースのアクションがリアルに還元されます。
-- **✅ Task Management & Nexloom Integration**: 
-  - プロジェクト管理ツール「Nexloom」と連携し、タスクの進捗を視覚化。
+- **✅ Task Management & Nexroom Integration**: 
+  - プロジェクト管理ツール「Nexroom」と連携し、タスクの進捗を視覚化。
   - ゲーム感覚で現実のタスクを消化できるシステム。
 - **🛒 Economy & Shop**: 
   - 独自通貨を導入。
@@ -72,13 +72,13 @@ git clone https://github.com/NPO-OpenCoralNetwork/metaverse-village.git
 
 ## 💬 Communication & Project Management
 
-本プロジェクトでは、円滑なコラボレーションのために **Nexloom** を全面的に活用します。
+本プロジェクトでは、円滑なコラボレーションのために **Nexroom** を全面的に活用します。
 
-- **💬 Text Chat**: 日常的な相談、技術的な議論、報告・連絡などはすべて Nexloom のチャット機能で行います。
-- **📄 Documentation**: 仕様書、議事録、各種ガイドラインなどのドキュメント管理も Nexloom 上で一元管理されます。
-- **✅ Task Management**: 開発タスク、バグ報告、マイルストーンの管理は Nexloom のタスク管理機能を使用して進捗を共有します。
+- **💬 Text Chat**: 日常的な相談、技術的な議論、報告・連絡などはすべて Nexroom のチャット機能で行います。
+- **📄 Documentation**: 仕様書、議事録、各種ガイドラインなどのドキュメント管理も Nexroom 上で一元管理されます。
+- **✅ Task Management**: 開発タスク、バグ報告、マイルストーンの管理は Nexroom のタスク管理機能を使用して進捗を共有します。
 
-何か不明点や議論が必要な場合は、まず Nexloom の適切なチャンネルで発信してください。
+何か不明点や議論が必要な場合は、まず Nexroom の適切なチャンネルで発信してください。
 
 ## 📝 Documentation
-詳細な仕様書、APIドキュメント、セットアップガイドは順次 Nexloom および本リポジトリに実装・追記予定です。
+詳細な仕様書、APIドキュメント、セットアップガイドは順次 Nexroom および本リポジトリに実装・追記予定です。
